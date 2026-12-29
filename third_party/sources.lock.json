@@ -1,0 +1,47 @@
+{
+  "format": "hifinvs_external_sources_v1",
+  "sources": [
+    {
+      "name": "depth_anything_3",
+      "release_path": "third_party/depth_anything_3",
+      "profile": "depth_anything_3_runtime",
+      "files": 33,
+      "sha256": "8f3ad8a774585c02d270dea34fee7eb593e44a2d823989525c5739559846c537",
+      "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+    },
+    {
+      "name": "pi3",
+      "release_path": "third_party/pi3",
+      "profile": "pi3_runtime",
+      "files": 21,
+      "sha256": "ffba843461e01c377ef44d5065cdf1b9d9aab3b13dbccbad9e0e48ee2e3d9bcc",
+      "source": "https://github.com/yyfz/Pi3"
+    },
+    {
+      "name": "vggt",
+      "release_path": "third_party/vggt",
+      "profile": "vggt_runtime",
+      "files": 17,
+      "sha256": "d53bb1e99ce0b426b05d7fdb285b52696aed300a389576c7f29cc54faffa6e52",
+      "source": "https://github.com/facebookresearch/vggt"
+    },
+    {
+      "name": "xfeat",
+      "release_path": "third_party/xfeat",
+      "source": "https://github.com/verlab/accelerated_features",
+      "profile": "xfeat_runtime",
+      "files": 5,
+      "sha256": "6fc93649d0c42aa28aae89a22f1701f2e90ffb53493edc405d9a382dc3a5e97d"
+    }
+  ],
+  "gsplat_wheel": {
+    "source": "https://github.com/nerfstudio-project/gsplat",
+    "commit": "0b4dddf04cb687367602c01196913cde6a743d70",
+    "glm_commit": "33b4a621a697a305bc3a7610d290677b96beb181",
+    "path": "third_party/wheels/gsplat-1.5.2-py3-none-any.whl",
+    "sha256": "e34790f969a0cc2a7a0fe12281c8546122e883dc20c09ad5008e28fd919099cc",
+    "build": "BUILD_NO_CUDA=1 with the pinned GLM headers. The wheel compiles CUDA kernels on first use."
+  },
+  "snapshot_note": "Checksums identify the bundled Python sources, including HiFiNVS adaptations.",
+  "digest_algorithm": "Sorted relative POSIX paths of Python files; concatenate uint64be(path length), path UTF-8, uint64be(content length), content; SHA-256."
+}

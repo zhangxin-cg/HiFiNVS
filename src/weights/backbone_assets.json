@@ -1,0 +1,85 @@
+{
+  "format": "hifinvs_backbone_assets_v1",
+  "assets": {
+    "da3": {
+      "kind": "huggingface",
+      "repo_id": "depth-anything/DA3NESTED-GIANT-LARGE-1.1",
+      "revision": "b2359bdf726fb44ef62acca04d629dcf158053e7",
+      "directory": "DA3NESTED-GIANT-LARGE-1.1",
+      "files": [
+        {
+          "name": "config.json",
+          "bytes": 3113,
+          "sha256": "09adf89474017e717bc05aa86fd3a378708ba8914b036d61874eced328069468"
+        },
+        {
+          "name": "model.safetensors",
+          "bytes": 6759558100,
+          "sha256": "8ebe871a022ed58d2fc8fdfb2ebdb31d57b60fe39611c849095851a7b7c6020c"
+        }
+      ]
+    },
+    "pi3": {
+      "kind": "huggingface",
+      "repo_id": "yyfz233/Pi3",
+      "revision": "b1a2678bfcdc34b4d3b4b199ea959629782106ff",
+      "directory": "pi3",
+      "files": [
+        {
+          "name": "model.safetensors",
+          "bytes": 3834909248,
+          "sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d"
+        }
+      ]
+    },
+    "vggt": {
+      "kind": "huggingface",
+      "repo_id": "facebook/VGGT-1B",
+      "revision": "d88e637d32a505f4a64de03f8588547b7f7d3ba6",
+      "directory": "vggt",
+      "files": [
+        {
+          "name": "model.pt",
+          "bytes": 5026874952,
+          "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
+        }
+      ]
+    },
+    "resnet18": {
+      "kind": "url",
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "directory": "resnet18",
+      "files": [
+        {
+          "name": "resnet18-f37072fd.pth",
+          "bytes": 46830571,
+          "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+        }
+      ]
+    },
+    "xfeat": {
+      "kind": "url",
+      "url": "https://cdn.jsdelivr.net/gh/verlab/accelerated_features@main/weights/xfeat.pt",
+      "directory": "xfeat",
+      "files": [
+        {
+          "name": "xfeat.pt",
+          "bytes": 6247949,
+          "sha256": "0f5187fd7bedd26c7fe6acc9685444493a165a35ecc087b33c2db3627f3ea10b"
+        }
+      ]
+    },
+    "lpips_vgg": {
+      "kind": "url",
+      "url": "https://download.pytorch.org/models/vgg16-397923af.pth",
+      "directory": "torch-cache/hub/checkpoints",
+      "files": [
+        {
+          "name": "vgg16-397923af.pth",
+          "bytes": 553433881,
+          "sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+        }
+      ]
+    }
+  }
+}

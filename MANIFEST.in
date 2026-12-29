@@ -1,0 +1,11 @@
+include LICENSE
+include Dockerfile .dockerignore .gitignore requirements.txt constraints-cu128.txt
+include eval.sh eval_docker.sh infer.sh
+include assets/pipeline.png data/README.md
+recursive-include scripts *.py *.sh
+recursive-include manifests *.json
+recursive-include docs *.md
+include third_party/sources.lock.json
+recursive-include third_party/wheels *.whl
+recursive-include licenses *.txt *.md
+global-exclude .DS_Store *.pyc

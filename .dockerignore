@@ -1,0 +1,15 @@
+weights/
+backbones/
+data/*
+!data/README.md
+results/
+outputs/
+.venv/
+.git/
+**/__pycache__/
+*.egg-info/
+build/
+dist/
+.DS_Store
+**/.DS_Store
+.ruff_cache/

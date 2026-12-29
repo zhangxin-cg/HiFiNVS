@@ -1,0 +1,20 @@
+# Direct runtime dependencies for the CUDA 12.8 release.
+# Use requirements.txt to select the matching CUDA and gsplat wheels.
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.26.4
+Pillow==12.3.0
+addict==2.4.0
+e3nn==0.6.0
+einops==0.8.2
+evo==1.37.1
+huggingface_hub==1.29.0
+imageio-ffmpeg==0.6.0
+omegaconf==2.3.1
+safetensors==0.8.0
+scipy==1.17.1
+torch-geometric==2.8.0.post1
+tqdm==4.70.0
+gsplat==1.5.2
+lpips==0.1.4
+opencv-python-headless==4.11.0.86

@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hifinvs-inference"
+version = "0.3.0"
+description = "HiFiNVS reconstruction and camera refinement"
+readme = "README.md"
+license-files = ["LICENSE", "licenses/*.txt", "licenses/*.md", "third_party/sources.lock.json"]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "gsplat==1.5.2", "torch==2.7.1", "torchvision==0.22.1", "numpy<2", "Pillow",
+  "addict", "e3nn", "einops", "evo", "huggingface_hub", "imageio-ffmpeg", "omegaconf",
+  "safetensors", "scipy", "torch-geometric", "tqdm",
+]
+
+[project.optional-dependencies]
+evaluation = ["lpips==0.1.4", "opencv-python-headless==4.11.0.86"]
+
+[project.scripts]
+hifinvs-infer = "hifinvs.inference.cli:main"
+hifinvs-download-backbones = "hifinvs.weights.assets:main"
+
+[tool.setuptools]
+packages = [
+  "hifinvs",
+  "hifinvs.weights",
+  "hifinvs.datasets",
+  "hifinvs.models",
+  "hifinvs.inference",
+  "hifinvs.rendering",
+  "hifinvs.geometry",
+  "hifinvs.datasets.dl3dv",
+  "hifinvs.models.camera_refiner",
+  "hifinvs.models.backbones",
+  "hifinvs.models.rgga",
+  "hifinvs.models.nvs",
+  "depth_anything_3",
+  "depth_anything_3.utils",
+  "depth_anything_3.model",
+  "depth_anything_3.model.utils",
+  "depth_anything_3.model.dinov2",
+  "depth_anything_3.model.dinov2.layers",
+  "pi3",
+  "pi3.utils",
+  "pi3.models",
+  "pi3.models.layers",
+  "pi3.models.dinov2",
+  "pi3.models.dinov2.layers",
+  "pi3.models.dinov2.models",
+  "pi3.models.dinov2.hub",
+  "vggt",
+  "vggt.layers",
+  "vggt.utils",
+  "vggt.heads",
+  "vggt.models",
+  "hifinvs_xfeat"
+]
+
+[tool.setuptools.package-dir]
+"hifinvs" = "src"
+"depth_anything_3" = "third_party/depth_anything_3"
+"pi3" = "third_party/pi3"
+"vggt" = "third_party/vggt"
+"hifinvs_xfeat" = "third_party/xfeat"
+
+[tool.setuptools.package-data]
+"hifinvs.weights" = ["backbone_assets.json"]
+
+[tool.ruff]
+line-length = 100

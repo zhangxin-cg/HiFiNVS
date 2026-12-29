@@ -1,0 +1,8 @@
+--find-links https://download-r2.pytorch.org/whl/cu128/torch/
+--find-links https://download-r2.pytorch.org/whl/cu128/torchvision/
+-c constraints-cu128.txt
+
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+./third_party/wheels/gsplat-1.5.2-py3-none-any.whl
+.[evaluation]
