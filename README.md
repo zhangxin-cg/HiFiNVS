@@ -98,7 +98,11 @@ bash eval.sh da3_960p --data_root /path/to/dl3dv_benchmark
 
 See [data/README.md](data/README.md) for the dataset layout.
 
-Evaluation covers 140 scenes with 8, 16, and 32 input views and three source camera settings — ground truth (`gt`), estimated (`before`), and refined (`after`). Each run writes its summary to `results/<preset>/overall.json`.
+Evaluation covers 140 scenes with 8, 16, and 32 input views and three source camera settings — ground truth (`gt`), estimated (`before`), and refined (`after`).
+
+For unposed evaluation (`before` and `after`), we apply evaluation-time pose alignment (EPA) to correct residual target pose errors after Sim(3) alignment, keeping the reconstructed scene fixed.
+
+Each run writes its summary to `results/<preset>/overall.json`.
 
 Use `--views 16 --modes after` for the 16-view refined setting. See the [evaluation protocol](docs/evaluation.md) for subsets, 448p presets, and metrics.
 
