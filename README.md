@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <sup>1</sup>&nbsp;Zhejiang&nbsp;University &nbsp; <sup>2</sup>&nbsp;Westlake&nbsp;University &nbsp; <sup>3</sup>&nbsp;Geely
+  <sup>1</sup>&nbsp;State Key Laboratory Of CAD&amp;CG, Zhejiang&nbsp;University<br>
+  <sup>2</sup>&nbsp;Westlake&nbsp;University &nbsp; <sup>3</sup>&nbsp;Geely
 </p>
 
 <h3 align="center">
